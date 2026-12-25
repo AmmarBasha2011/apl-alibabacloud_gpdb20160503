@@ -1,0 +1,20 @@
+{
+  "name": "alibabacloud_gpdb20160503",
+  "package": "alibabacloud-gpdb20160503",
+  "version": "1.0.0",
+  "title": "مكتبة alibabacloud_gpdb20160503 للغة APL",
+  "description": "مكتبة alibabacloud_gpdb20160503 للغة APL. كلمات عربية للغة APL تلف حزمة alibabacloud_gpdb20160503.",
+  "entry": "alibabacloud_gpdb20160503_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "alibabacloud-gpdb20160503"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "alibabacloud_gpdb20160503"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-alibabacloud_gpdb20160503"
+}
