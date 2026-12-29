@@ -1,3 +1,5 @@
+Last updated: 2026-12-25
+
 # مكتبة alibabacloud_gpdb20160503 للغة APL
 
 مكتبة alibabacloud_gpdb20160503 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `alibabacloud_gpdb20160503`.
